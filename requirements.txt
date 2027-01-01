@@ -1,0 +1,6 @@
+mkdocs
+mkdocs-material
+mkdocs-video
+mkdocs-redirects
+mkdocs-git-revision-date-localized-plugin
+mkdocs-awesome-pages-plugin==2.10.1
